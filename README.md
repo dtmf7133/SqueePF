@@ -12,7 +12,7 @@ SqueePF born as an attempt to contribute to the security of your websites in thi
 
 For any need of software additions, plugins and improvements please write to <a href="mailto:info@numode.eu">info@numode.eu</a>  
 
-To help please donate by clicking <a href="https://gaox.io/l/dona1">https://gaox.io/l/dona1</a> and filling the form.
+To help please donate by clicking <a href="https://numd.eu/l/dona1">https://numd.eu/l/dona1</a> and filling the form.
 
 Screenshot #1:
 
@@ -28,4 +28,4 @@ Screenshot #2:
 
 ![SqueePF in action #2](/Public/res/screenshot2.png)<br>
 
-Feedback: <a href="mailto:code@gaox.io">code@gaox.io</a>
+Feedback: <a href="mailto:code@numd.eu">code@numd.eu</a>
